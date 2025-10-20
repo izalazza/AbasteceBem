@@ -1,0 +1,80 @@
+/* Fundo com gradiente e centralização */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #0077b6, #00b4d8, #90e0ef);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #023e8a;
+}
+
+/* Caixa principal */
+.box {
+  background: #ffffffdd;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 30px 40px;
+  text-align: center;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+
+/* Título e descrição */
+h1 {
+  margin-bottom: 10px;
+  color: #023e8a;
+}
+
+.descricao {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Campos de entrada */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #90e0ef;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #00b4d8;
+  box-shadow: 0 0 5px #00b4d8;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #023e8a;
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}

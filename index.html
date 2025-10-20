@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AbasteceBem</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <h1>AbasteceBem</h1>
+      <p class="descricao">Descubra qual combustível compensa mais para o seu carro!</p>
+
+      <label for="etanol">Etanol (R$):</label>
+      <input id="etanol" type="number" placeholder="Ex: 4.29" step="0.01">
+
+      <label for="gasolina">Gasolina (R$):</label>
+      <input id="gasolina" type="number" placeholder="Ex: 5.89" step="0.01">
+
+      <button onclick="calcular()">Calcular</button>
+
+      <p id="resultado"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
